@@ -25,8 +25,5 @@ A stateless, engine-agnostic resource scheduler. Eru core allocates CPU, memory,
 
 | Repository | Description | Docs |
 |---|---|---|
-| [footstone](https://github.com/projecteru2/footstone) | Dockerfiles for building and testing the Eru system | — |
-| [quickstart](https://github.com/projecteru2/quickstart) | Start a standalone Eru and run something on it | — |
-| [docker-cni](https://github.com/projecteru2/docker-cni) | CNI wiring for Docker workloads | — |
-| [grpctest](https://github.com/projecteru2/grpctest) | A utility to test gRPC services | — |
-| [white-paper](https://github.com/projecteru2/white-paper) | Design white paper of Eru | — |
+| [quickstart](https://github.com/projecteru2/quickstart) | Start a standalone Eru and run something on it | [docs](https://projecteru2.github.io/quickstart/) |
+| [footstone](https://github.com/projecteru2/footstone) | Container images for building and testing the Eru system | [docs](https://projecteru2.github.io/footstone/) |
