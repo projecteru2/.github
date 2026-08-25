@@ -13,14 +13,6 @@ A stateless, engine-agnostic resource scheduler. Eru core allocates CPU, memory,
 | [cli](https://github.com/projecteru2/cli) | Command-line client — pods, nodes, workloads, images, networks and lambdas over the core gRPC API | [docs](https://projecteru2.github.io/cli/) |
 | [resource-extend](https://github.com/projecteru2/resource-extend) | Out-of-tree resource plugins — GPU and storage/volume scheduling as external plugin binaries | [docs](https://projecteru2.github.io/resource-extend/) |
 
-### Virtualization
-
-| Repository | Description | Docs |
-|---|---|---|
-| [yavirt](https://github.com/projecteru2/yavirt) | Yet another virt daemon — libvirt-backed VM runtime driven by core | — |
-| [libyavirt](https://github.com/projecteru2/libyavirt) | Go client library for yavirt | — |
-| [vmihub](https://github.com/projecteru2/vmihub) | Image hub for virtual machine images | — |
-
 ### Tooling
 
 | Repository | Description | Docs |
