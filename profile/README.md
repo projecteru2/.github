@@ -4,6 +4,12 @@ A stateless, engine-agnostic resource scheduler. Eru core allocates CPU, memory,
 
 **Documentation: [projecteru2.github.io](https://projecteru2.github.io/)**
 
+### Data plane
+
+| Repository | Description | Docs |
+|---|---|---|
+| [mithril](https://github.com/projecteru2/mithril) | Fast thread-per-core Redis Cluster proxy in Rust — RESP2/RESP3, transparent topology absorption, per-slot multi-key fan-out, cluster emulation | [docs](https://projecteru2.github.io/mithril/) |
+
 ### Core
 
 | Repository | Description | Docs |
